@@ -1,2 +1,1 @@
-# cbopesy
-OS emulator for cbopesy class
+download the zip file and follow the instuction in the readme file.
